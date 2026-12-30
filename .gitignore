@@ -1,0 +1,18 @@
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.obj
+*.o
+*.log
+*.user
+*.suo
+
+# Local network snapshots and build artifacts
+*.data
+*.data.bak
+*.data.tmp
+build/
+tests/.runs/

@@ -1,0 +1,18 @@
+CXX      = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -O2 -I./include
+TARGET   = sociallink
+SRC      = src/main.cpp
+HEADERS  = $(wildcard include/*.h)
+
+.PHONY: all clean run
+
+all: $(TARGET)
+
+$(TARGET): $(SRC) $(HEADERS)
+	$(CXX) $(CXXFLAGS) -o $(TARGET) $(SRC)
+
+run: all
+	./$(TARGET)
+
+clean:
+	rm -f $(TARGET)
