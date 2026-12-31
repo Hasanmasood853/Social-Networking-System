@@ -16,3 +16,7 @@ x86/
 *.data.tmp
 build/
 tests/.runs/
+
+# Keep the final report local until submission
+SocialLink_Project_Report_Concise.docx
+SocialLink_Project_Report_Concise.pdf

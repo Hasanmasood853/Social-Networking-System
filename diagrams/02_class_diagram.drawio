@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="SocialLink report" version="24.7.17">
+  <diagram id="02_class_diagram" name="02 Class Diagram">
+    <mxGraphModel dx="760" dy="700" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="760" pageHeight="700">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sn" value="SocialNetwork&#10;- graph: Graph&#10;- msgSystem: MessagingSystem&#10;- feed: NewsFeed&#10;- undoStack: MyStack&lt;Action&gt;&#10;+ addUser(name, age): int&#10;+ undo(): bool" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="210" y="10" width="345" height="175" />
+        </mxCell>
+        <mxCell id="sn_divider" style="shape=line;strokeColor=#315B7C;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="210" y="43" width="345" height="0" />
+        </mxCell>
+        <mxCell id="g" value="Graph&#10;- users: MyVector&lt;User&gt;&#10;- adj: MyVector&lt;AdjEntry&gt;&#10;+ getPath(src, dst)&#10;+ findSCC()" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="15" y="270" width="285" height="133" />
+        </mxCell>
+        <mxCell id="g_divider" style="shape=line;strokeColor=#315B7C;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="15" y="303" width="285" height="0" />
+        </mxCell>
+        <mxCell id="m" value="MessagingSystem&#10;- inboxes: MyVector&lt;InboxEntry&gt;&#10;- allMessages: MyVector&lt;Message&gt;&#10;+ sendMessage(from, to, content)&#10;+ readNext(uid): Message" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="405" y="270" width="345" height="133" />
+        </mxCell>
+        <mxCell id="m_divider" style="shape=line;strokeColor=#315B7C;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="405" y="303" width="345" height="0" />
+        </mxCell>
+        <mxCell id="f" value="NewsFeed&#10;- allPosts: MyVector&lt;Post&gt;&#10;+ createPost(uid, content)&#10;+ likePost(userID, postID)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="405" y="475" width="345" height="112" />
+        </mxCell>
+        <mxCell id="f_divider" style="shape=line;strokeColor=#315B7C;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="405" y="508" width="345" height="0" />
+        </mxCell>
+        <mxCell id="u" value="User&#10;+ userID, name, age&#10;+ interests, activityScore, status" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="15" y="475" width="285" height="91" />
+        </mxCell>
+        <mxCell id="u_divider" style="shape=line;strokeColor=#315B7C;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="15" y="508" width="285" height="0" />
+        </mxCell>
+        <mxCell id="p" value="Persistence&#10;+ save(source, path, error): bool&#10;+ load(target, path, error): bool" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="185" y="610" width="380" height="80" />
+        </mxCell>
+        <mxCell id="p_divider" style="shape=line;strokeColor=#315B7C;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="185" y="643" width="380" height="0" />
+        </mxCell>
+        <mxCell id="e0" value="1" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;startArrow=diamond;startFill=1;endArrow=none;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="sn" target="g">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="1" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;startArrow=diamond;startFill=1;endArrow=none;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="sn" target="m">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="1" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;startArrow=diamond;startFill=1;endArrow=none;exitX=1.0;exitY=0.5142857142857142;entryX=0.5072463768115942;entryY=0.0;" edge="1" parent="1" source="sn" target="f">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="755" y="100" />
+              <mxPoint x="755" y="455" />
+              <mxPoint x="580" y="455" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="0..*" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;startArrow=diamond;startFill=1;endArrow=none;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" edge="1" parent="1" source="g" target="u">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="friend access" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.0;exitY=0.5;entryX=0.4927536231884058;entryY=1.0;" edge="1" parent="1" source="p" target="sn">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="5" y="650" />
+              <mxPoint x="5" y="225" />
+              <mxPoint x="380" y="225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

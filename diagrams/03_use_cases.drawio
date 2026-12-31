@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="SocialLink report" version="24.7.17">
+  <diagram id="03_use_cases" name="03 Use Cases">
+    <mxGraphModel dx="760" dy="550" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="760" pageHeight="550">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="actor" value="CLI operator" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="210" width="50" height="100" />
+        </mxCell>
+        <mxCell id="0" value="Manage profiles and interests" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;ellipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="300" y="15" width="430" height="62" />
+        </mxCell>
+        <mxCell id="1" value="Follow / unfollow users" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;ellipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="300" y="103" width="430" height="62" />
+        </mxCell>
+        <mxCell id="2" value="Send and read messages" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;ellipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="300" y="191" width="430" height="62" />
+        </mxCell>
+        <mxCell id="3" value="Create, like and comment on posts" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;ellipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="300" y="279" width="430" height="62" />
+        </mxCell>
+        <mxCell id="4" value="Recommend, rank and analyse paths" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;ellipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="300" y="367" width="430" height="62" />
+        </mxCell>
+        <mxCell id="5" value="Save, reload and undo actions" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF3F8;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=17;ellipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="300" y="455" width="430" height="62" />
+        </mxCell>
+        <mxCell id="e0" value="" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=none;exitX=1.0;exitY=0.4;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="actor" target="0">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=none;exitX=1.0;exitY=0.4;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="actor" target="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=none;exitX=1.0;exitY=0.4;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="actor" target="2">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=none;exitX=1.0;exitY=0.4;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="actor" target="3">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=none;exitX=1.0;exitY=0.4;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="actor" target="4">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=none;html=0;strokeColor=#315B7C;fontFamily=Times New Roman;fontSize=15;labelBackgroundColor=#FFFFFF;endArrow=none;exitX=1.0;exitY=0.4;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="actor" target="5">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
